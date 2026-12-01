@@ -1,0 +1,17 @@
+{
+  "name": "gustavo-xavier-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npm run test:unit && npm run test:playwright",
+    "test:unit": "node --test tests/unit/*.test.js",
+    "test:playwright": "playwright test",
+    "test:functional": "playwright test tests/functional.spec.js",
+    "test:accessibility": "playwright test tests/accessibility.spec.js",
+    "test:usability": "playwright test tests/usability.spec.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.65.1"
+  }
+}
