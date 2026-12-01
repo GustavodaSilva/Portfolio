@@ -84,3 +84,4 @@ If the repository is named `YOUR_USERNAME.github.io`, the site is published at `
 Edit `index.html`, `styles.css`, or `theme.js`, then commit and push the changes to `main`. GitHub Pages will deploy the update automatically.
 
 The site does not call Ollama or require an API key. Keep secrets out of the repository.
+# Portfolio
