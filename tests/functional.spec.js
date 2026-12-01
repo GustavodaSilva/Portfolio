@@ -46,3 +46,13 @@ test("contact links use the supplied email and LinkedIn profile", async ({ page 
     "https://www.linkedin.com/in/gustavo-da-silva/",
   );
 });
+
+test("loads the SVG favicon referenced by the page", async ({ page }) => {
+  await expect(page.locator('link[rel="icon"]')).toHaveAttribute("href", "favicon.svg");
+
+  const iconUrl = new URL("favicon.svg", page.url()).toString();
+  const response = await page.request.get(iconUrl);
+
+  expect(response.ok()).toBeTruthy();
+  expect(response.headers()["content-type"]).toContain("image/svg+xml");
+});

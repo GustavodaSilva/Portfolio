@@ -4,6 +4,7 @@ module.exports = defineConfig({
   testDir: "./tests",
   testMatch: "**/*.spec.js",
   fullyParallel: true,
+  workers: 2,
   reporter: [["list"], ["html", { outputFolder: "playwright-report", open: "never" }]],
   use: {
     ...devices["Desktop Chrome"],

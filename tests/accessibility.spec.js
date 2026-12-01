@@ -3,6 +3,9 @@ const { expect, test } = require("@playwright/test");
 
 test("page meets WCAG 2.1 AA checks in both themes", async ({ page }) => {
   await page.goto("/");
+  await page.addStyleTag({
+    content: "*, *::before, *::after { transition: none !important; }",
+  });
 
   for (const theme of ["light", "dark"]) {
     if (theme === "dark") {
